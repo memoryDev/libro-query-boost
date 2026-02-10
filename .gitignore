@@ -46,3 +46,6 @@ data/
 ### OS Specifics ###
 .DS_Store
 Thumbs.db
+
+# Secret properties
+application-secret.yml

@@ -25,7 +25,7 @@ public class Book {
     private Integer stock;
 
     @Version
-    private Long version;
+    private Long version = 0L;
 
     public static Book of(String title, Integer price, String author, BookCategory category, BookStatus status, Integer stock) {
         Book book = new Book();
